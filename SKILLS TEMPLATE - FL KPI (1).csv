@@ -1,0 +1,45 @@
+FL TAPS DAYLI,,,,,,,,,,FL TAPS WEEKLY,,,,,,,,,FL TAPS MONTHLY,,,,,,
+YEAR,MONTH#,MONTH,WEEK,DATE,SPECIALIST,SUM of HOURS,SUM of TOTAL,PER HOUR,,YEAR,MONTH#,MONTH,WEEK,SPECIALIST,SUM of HOURS,SUM of TOTAL,PER HOUR,,YEAR,MONTH#,MONTH,SPECIALIST,SUM of HOURS,SUM of TOTAL,PER HOUR
+1899,12,December,4December,,Marcelo Lavin,0.00,0,,,1899,12,December,4December,Marcelo Lavin,0.00,0,,,1899,12,December,Marcelo Lavin,0.00,0,
+,,,, Total,,0.00,0,,,,,,4December Total,,0.00,0,,,,,December Total,,0.00,0,
+,,,4December Total,,,0.00,0,,,,,December Total,,,0.00,0,,,,12 Total,,,0.00,0,
+,,December Total,,,,0.00,0,,,,12 Total,,,,0.00,0,,,2026,1,January,Ana Soto,21.62,2770,128.10
+,12 Total,,,,,0.00,0,,,2026,1,January,0January Total,,1.89,292,154.70,,,,,Paola Zamora,18.85,2122,112.60
+2026,1,January Total,,,,40.47,4892,120.88,,,,,1January Total,,10.68,1434,134.31,,,,January Total,,40.47,4892,120.88
+,1 Total,,,,,40.47,4892,120.88,,,,,2January Total,,11.96,1396,116.73,,,1 Total,,,40.47,4892,120.88
+,2,February,1February Total,,,8.76,1404,160.25,,,,,3January Total,,7.04,764,108.45,,,2,February,Ana Soto,21.77,3731,171.35
+,,,2February Total,,,8.76,1247,142.43,,,,,4January Total,,8.90,1006,113.03,,,,,Paola Zamora,15.98,2273,142.22
+,,,3February Total,,,9.00,1540,171.07,,,,January Total,,,40.47,4892,120.88,,,,February Total,,37.76,6004,159.02
+,,,4February Total,,,11.24,1813,161.34,,,1 Total,,,,40.47,4892,120.88,,,2 Total,,,37.76,6004,159.02
+,,February Total,,,,37.76,6004,159.02,,,2,February,1February Total,,8.76,1404,160.25,,,3,March,Ana Soto,32.86,4534,137.96
+,2 Total,,,,,37.76,6004,159.02,,,,,2February Total,,8.76,1247,142.43,,,,,Paola Zamora,24.16,3178,131.53
+,3,March,1March Total,,,11.48,1521,132.44,,,,,3February Total,,9.00,1540,171.07,,,,March Total,,57.03,7712,135.24
+,,,2March Total,,,13.86,1624,117.14,,,,,4February Total,,11.24,1813,161.34,,,3 Total,,,57.03,7712,135.24
+,,,3March Total,,,14.71,2016,137.07,,,,February Total,,,37.76,6004,159.02,,,4,April,Ana Soto,25.60,4609,180.06
+,,,4March Total,,,9.49,1473,155.20,,,2 Total,,,,37.76,6004,159.02,,,,,Paola Zamora,10.90,1703,156.22
+,,,5March Total,,,7.48,1078,144.12,,,3,March,1March Total,,11.48,1521,132.44,,,,,Marcelo Lavin,10.43,1170,112.20
+,,March Total,,,,57.03,7712,135.24,,,,,2March Total,,13.86,1624,117.14,,,,April Total,,46.92,7482,159.45
+,3 Total,,,,,57.03,7712,135.24,,,,,3March Total,,14.71,2016,137.07,,,4 Total,,,46.92,7482,159.45
+,4,April,0April Total,,,7.71,1260,163.33,,,,,4March Total,,9.49,1473,155.20,,,5,May,Marcelo Lavin,5.89,613,104.10
+,,,1April Total,,,8.69,1567,180.41,,,,,5March Total,,7.48,1078,144.12,,,,May Total,,5.89,613,104.10
+,,,2April Total,,,11.05,2044,185.02,,,,March Total,,,57.03,7712,135.24,,,5 Total,,,5.89,613,104.10
+,,,3April Total,,,15.18,1968,129.61,,,3 Total,,,,57.03,7712,135.24,,Grand Total,,,,188.07,26703,141.99
+,,,4April Total,,,4.29,643,149.77,,,4,April,0April Total,,7.71,1260,163.33,,,,,,,,
+,,April Total,,,,46.92,7482,159.45,,,,,1April Total,,8.69,1567,180.41,,,,,,,,
+,4 Total,,,,,46.92,7482,159.45,,,,,2April,Ana Soto,6.95,1425,205.09,,,,,,,,
+,5,May,0May Total,,,2.15,184,85.47,,,,,,Paola Zamora,4.10,619,151.00,,,,,,,,
+,,,1May,05/04,Marcelo Lavin,2.45,233,94.96,,,,,2April Total,,11.05,2044,185.02,,,,,,,,
+,,,,05/04 Total,,2.45,233,94.96,,,,,3April,Ana Soto,9.05,1441,159.23,,,,,,,,
+,,,,05/05,Marcelo Lavin,1.28,196,152.89,,,,,,Marcelo Lavin,6.13,527,85.91,,,,,,,,
+,,,,05/05 Total,,1.28,196,152.89,,,,,3April Total,,15.18,1968,129.61,,,,,,,,
+,,,1May Total,,,3.74,429,114.84,,,,,4April,Marcelo Lavin,4.29,643,149.77,,,,,,,,
+,,May Total,,,,5.89,613,104.10,,,,,4April Total,,4.29,643,149.77,,,,,,,,
+,5 Total,,,,,5.89,613,104.10,,,,April Total,,,46.92,7482,159.45,,,,,,,,
+Grand Total,,,,,,188.07,26703,141.99,,,4 Total,,,,46.92,7482,159.45,,,,,,,,
+,,,,,,,,,,,5,May,0May,Marcelo Lavin,2.15,184,85.47,,,,,,,,
+,,,,,,,,,,,,,0May Total,,2.15,184,85.47,,,,,,,,
+,,,,,,,,,,,,,1May,Marcelo Lavin,3.74,429,114.84,,,,,,,,
+,,,,,,,,,,,,,1May Total,,3.74,429,114.84,,,,,,,,
+,,,,,,,,,,,,May Total,,,5.89,613,104.10,,,,,,,,
+,,,,,,,,,,,5 Total,,,,5.89,613,104.10,,,,,,,,
+,,,,,,,,,,Grand Total,,,,,188.07,26703,141.99,,,,,,,,
